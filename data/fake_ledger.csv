@@ -1,0 +1,7 @@
+ledger_id,invoice_id,posted_date,amount,account,data_status
+LED-7701,INV-1101,2026-02-20,2400.00,accounts_receivable,"FAKE — synthetic demo row, not a real company"
+LED-7702,INV-1102,2026-02-27,1850.00,accounts_receivable,"FAKE — synthetic demo row, not a real company"
+LED-7703,INV-1103,2026-02-06,3200.00,accounts_receivable,"FAKE — synthetic demo row, not a real company"
+LED-7704,INV-1104,2026-02-16,1500.00,accounts_receivable,"FAKE — synthetic demo row, not a real company"
+LED-7705,INV-1105,2026-02-18,2000.00,accounts_receivable,"FAKE — synthetic demo row, not a real company"
+LED-7707,INV-1107,2026-02-10,1080.00,accounts_receivable,"FAKE — synthetic demo row, not a real company"

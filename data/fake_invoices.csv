@@ -1,0 +1,8 @@
+invoice_id,customer,issue_date,due_date,amount,currency,memo,data_status
+INV-1101,Riverbend Studio,2026-02-20,2026-03-06,2400.00,USD,February retainer,"FAKE — synthetic demo row, not a real company"
+INV-1102,Pine & Co,2026-02-27,2026-03-13,1850.00,USD,March design package,"FAKE — synthetic demo row, not a real company"
+INV-1103,Atlas Legal,2026-02-06,2026-02-20,3200.00,USD,January consulting,"FAKE — synthetic demo row, not a real company"
+INV-1104,Northlight Design,2026-02-16,2026-03-02,1500.00,USD,Brand workshop,"FAKE — synthetic demo row, not a real company"
+INV-1105,Maple Court Advisors,2026-02-18,2026-03-04,2000.00,USD,Monthly advisory,"FAKE — synthetic demo row, not a real company"
+INV-1106,Cobalt Press,2026-02-13,2026-02-27,4100.00,USD,Print production,"FAKE — synthetic demo row, not a real company"
+INV-1107,Bright Channel Media,2026-02-10,2026-02-24,980.00,USD,Ad creative,"FAKE — synthetic demo row, not a real company"
